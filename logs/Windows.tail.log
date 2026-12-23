@@ -1,14 +1,14 @@
 -- Building for: Visual Studio 18 2026
--- The C compiler identification is MSVC 19.51.36260.0
--- The CXX compiler identification is MSVC 19.51.36260.0
+-- The C compiler identification is MSVC 19.52.37032.0
+-- The CXX compiler identification is MSVC 19.52.37032.0
 -- Detecting C compiler ABI info
 -- Detecting C compiler ABI info - done
--- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
 -- Detecting C compile features
 -- Detecting C compile features - done
 -- Detecting CXX compiler ABI info
 -- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
 -- Configuring juceaide
@@ -35,7 +35,7 @@ Call Stack (most recent call first):
   CMakeLists.txt:45 (juce_add_plugin)
 
 
--- Configuring done (130.6s)
+-- Configuring done (145.7s)
 -- Generating done (0.2s)
 CMake Warning (unused-cli):
   Manually-specified variables were not used by the project:
@@ -44,50 +44,50 @@ CMake Warning (unused-cli):
 
 
 -- Build files have been written to: D:/a/purrfect-cut/purrfect-cut/build
-MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
   Checking File Globs
   1>Checking Build System
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
   test_core.cpp
   test_core.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_core.exe
-MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
   Checking File Globs
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
   test_more.cpp
   test_more.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_more.exe
-MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
   Checking File Globs
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
   test_pitch.cpp
   test_pitch.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_pitch.exe
-MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
   Checking File Globs
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
   test_track.cpp
   test_track.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_track.exe
-MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
   Checking File Globs
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
   test_poly.cpp
   test_poly.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_poly.exe
-MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
   Checking File Globs
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
   test_spectral.cpp
   test_spectral.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_spectral.exe
-MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
   Checking File Globs
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
   test_notes.cpp
   test_notes.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_notes.exe
-MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
   Checking File Globs
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
@@ -95,7 +95,7 @@ MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
   test_session.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_session.exe
 Test project D:/a/purrfect-cut/purrfect-cut/build
     Start 1: core
-1/8 Test #1: core .............................   Passed    0.03 sec
+1/8 Test #1: core .............................   Passed    0.02 sec
     Start 2: sampler_and_view
 2/8 Test #2: sampler_and_view .................   Passed    1.70 sec
     Start 3: pitch
@@ -105,16 +105,16 @@ Test project D:/a/purrfect-cut/purrfect-cut/build
     Start 5: poly
 5/8 Test #5: poly .............................   Passed    0.20 sec
     Start 6: spectral
-6/8 Test #6: spectral .........................   Passed    3.02 sec
+6/8 Test #6: spectral .........................   Passed    3.01 sec
     Start 7: notes
-7/8 Test #7: notes ............................   Passed    1.99 sec
+7/8 Test #7: notes ............................   Passed    2.01 sec
     Start 8: session
-8/8 Test #8: session ..........................   Passed    1.38 sec
+8/8 Test #8: session ..........................   Passed    1.36 sec
 
 100% tests passed out of 8
 
-Total Test time (real) =  11.52 sec
-MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+Total Test time (real) =  11.51 sec
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
   Checking File Globs
   Generating PurrfectCut_artefacts/JuceLibraryCode/PurrfectCut_resources.rc
@@ -122,18 +122,18 @@ MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
   Building VST3 manifest helper for PurrfectCutSampler
-  PurrfectCut_rc_lib.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\PurrfectCut_rc_lib.dir\Release\PurrfectCut_rc_lib.lib
   PurrfectCutSampler_rc_lib.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\PurrfectCutSampler_rc_lib.dir\Release\PurrfectCutSampler_rc_lib.lib
-  -- The CXX compiler identification is MSVC 19.51.36260.0
+  PurrfectCut_rc_lib.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\PurrfectCut_rc_lib.dir\Release\PurrfectCut_rc_lib.lib
+  -- The CXX compiler identification is MSVC 19.52.37032.0
   -- Detecting CXX compiler ABI info
   -- Detecting CXX compiler ABI info - done
-  -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+  -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
   -- Detecting CXX compile features
   -- Detecting CXX compile features - done
-  -- Configuring done (2.0s)
+  -- Configuring done (2.3s)
   -- Generating done (0.0s)
   -- Build files have been written to: D:/a/purrfect-cut/purrfect-cut/build/vst3_helpers/PurrfectCutSampler
-  MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+  MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
   
     1>Checking Build System
     Building Custom Rule D:/a/purrfect-cut/purrfect-cut/build/_deps/juce-src/extras/Build/CMake/juce_vst3_helper/CMakeLists.txt
@@ -181,22 +181,22 @@ D:\a\purrfect-cut\purrfect-cut\build\_deps\juce-src\modules\juce_gui_basics\juce
   removing moduleinfo.json
   creating D:/a/purrfect-cut/purrfect-cut/build/PurrfectCutSampler_artefacts/Release/VST3/Purrfect Cut Sampler.vst3/Contents/Resources/moduleinfo.json
   test_core.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_core.exe
-  test_more.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_more.exe
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
+  test_more.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_more.exe
   test_notes.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_notes.exe
   test_pitch.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_pitch.exe
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
-  test_session.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_session.exe
   test_poly.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_poly.exe
-  test_track.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_track.exe
+  test_session.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_session.exe
   test_spectral.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_spectral.exe
+  test_track.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\Release\test_track.exe
   Main.cpp
   juce_audio_utils.cpp
   juce_audio_processors.cpp
+  juce_gui_extra.cpp
   juce_audio_plugin_client_AAX.cpp
   juce_audio_plugin_client_AAX_utils.cpp
   juce_audio_plugin_client_ARA.cpp
-  juce_gui_extra.cpp
   juce_audio_plugin_client_LV2.cpp
   juce_audio_plugin_client_Standalone.cpp
   juce_audio_plugin_client_Unity.cpp
@@ -224,7 +224,7 @@ D:\a\purrfect-cut\purrfect-cut\build\_deps\juce-src\modules\juce_gui_basics\juce
   PurrfectCut.vcxproj -> D:\a\purrfect-cut\purrfect-cut\build\PurrfectCut_artefacts\Release\Purrfect Cut.exe
   Building Custom Rule D:/a/purrfect-cut/purrfect-cut/CMakeLists.txt
 Started validating: D:\a\purrfect-cut\purrfect-cut\build\PurrfectCutSampler_artefacts\Release\VST3\Purrfect Cut Sampler.vst3
-Random seed: 0x373aa72
+Random seed: 0x36a2bbb
 Validation started
 Strictness level: 5
 -----------------------------------------------------------------
