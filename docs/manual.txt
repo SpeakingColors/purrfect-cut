@@ -18,6 +18,13 @@ Purrfect Cut is an audio editor and a sampler with FX, as a desktop app and a VS
 # FX chain
 - Drive (Drive, Transistor, Fuzz and Mix), Squash, Duck (amount, shape, rate, tempo or free Hz, target, source shape or sidechain, restart on key), Delay (time, feedback, shift, shimmer, damping, mix), Reverb (type, decay, size, pre-delay, modulation, damping, shimmer pitch and amount, mix), Width and Output level.
 
+# About and updates
+- The About & Support window has two buttons for updates and the source code.
+- Open Studio 87 Gear Updater: opens Studio 87 Gear Updater to check this plugin for updates. Nothing is sent anywhere. If it is not installed, the GitHub page opens instead and a one-line note tells you so.
+- Open on GitHub: opens this plugin's home page on GitHub in your browser. Nothing is sent by the plugin.
+- Get Studio 87 Gear Updater from github.com/SpeakingColors/gearupdater/releases.
+- These two buttons are part of the designed window (the interactive mockup). The current app and plugin windows do not have an About page yet, so use the links above by hand.
+
 # Recommendations
 - Use Slices mode on drum loops, and Duck with a sidechain input to pump a pad under a kick.
 - Not tried on very long files or tuned by ear yet: please report problems on GitHub.
