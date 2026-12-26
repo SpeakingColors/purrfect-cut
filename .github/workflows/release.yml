@@ -221,4 +221,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then gh release upload "$TAG" "$ZIP" --clobber; exit 0; fi
-          gh release create "$TAG" "$ZIP" --target "$GITHUB_SHA" --prerelease --title "$PRODUCT $TAG (test build)" --notes "Test build, not tuned by ear yet. Includes the Purrfect Cut editor app and the VST3 sampler. The sampler window is the plain list of controls for now (the designed window is only in the mockup). One zip: installers for Windows (.exe), macOS (.pkg), Linux ($NAME-Setup, double click it), the PDF manual and INSTALL.txt. Everything works offline. SHA-256 sums are inside the zip."
+          gh release create "$TAG" "$ZIP" --target "$GITHUB_SHA" --prerelease --title "$PRODUCT $TAG (test build)" --notes "Test build, not tuned by ear yet. Includes the Purrfect Cut editor app and the VST3 sampler. One zip: installers for Windows (.exe), macOS (.pkg), Linux ($NAME-Setup, double click it), the PDF manual and INSTALL.txt. Everything works offline. SHA-256 sums are inside the zip."
